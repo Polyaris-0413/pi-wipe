@@ -1,0 +1,32 @@
+{
+  "name": "pi-wipe",
+  "version": "0.1.0",
+  "description": "Pi extension that permanently deletes the current session and starts a new one",
+  "type": "module",
+  "license": "MIT",
+  "author": "Polyaris",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Polyaris-0413/pi-wipe.git"
+  },
+  "homepage": "https://github.com/Polyaris-0413/pi-wipe#readme",
+  "bugs": {
+    "url": "https://github.com/Polyaris-0413/pi-wipe/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "session"
+  ],
+  "files": [
+    "wipe.ts"
+  ],
+  "pi": {
+    "extensions": [
+      "./wipe.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
