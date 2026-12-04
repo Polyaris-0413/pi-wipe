@@ -26,4 +26,4 @@ pi remove git:github.com/Polyaris-0413/pi-wipe
 
 ## License
 
-MIT
+[MIT](https://github.com/Polyaris-0413/pi-wipe/blob/main/LICENSE)
