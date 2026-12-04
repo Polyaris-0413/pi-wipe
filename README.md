@@ -10,7 +10,7 @@ pi install git:github.com/Polyaris-0413/pi-wipe
 
 ## Usage
 
-Run `/wipe` in a session. The new session starts first; then the old session file is deleted from disk.
+Run `/wipe` to start a new session and delete the old one.
 
 ## Update
 
