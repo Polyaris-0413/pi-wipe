@@ -1,17 +1,11 @@
 # pi-wipe
 
-A [Pi](https://pi.dev) extension that adds `/wipe`: start a new session and delete the current one.
+A [Pi](https://pi.dev) extension that adds a `/wipe` command.
 
 ## Install
 
 ```bash
 pi install git:github.com/Polyaris-0413/pi-wipe
-```
-
-Pin a release instead with `@v1.0.0`:
-
-```bash
-pi install git:github.com/Polyaris-0413/pi-wipe@v1.0.0
 ```
 
 ## Usage
