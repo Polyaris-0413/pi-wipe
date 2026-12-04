@@ -7,7 +7,7 @@ export default function (pi: ExtensionAPI) {
 		handler: async (_args, ctx) => {
 			const sessionFile = ctx.sessionManager.getSessionFile();
 
-			await ctx.newSession({
+			const result = await ctx.newSession({
 				withSession: async (ctx) => {
 					if (!sessionFile) return;
 					try {
@@ -18,6 +18,10 @@ export default function (pi: ExtensionAPI) {
 					}
 				},
 			});
+
+			if (result.cancelled) {
+				ctx.ui.notify("Wipe cancelled", "info");
+			}
 		},
 	});
 }
