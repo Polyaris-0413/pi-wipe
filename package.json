@@ -1,6 +1,6 @@
 {
   "name": "pi-wipe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Pi extension that permanently deletes the current session and starts a new one",
   "type": "module",
   "license": "MIT",
