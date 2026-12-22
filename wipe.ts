@@ -8,13 +8,13 @@ export default function (pi: ExtensionAPI) {
 			const sessionFile = ctx.sessionManager.getSessionFile();
 
 			const result = await ctx.newSession({
-				withSession: async (ctx) => {
+				withSession: async (newCtx) => {
 					if (!sessionFile) return;
 					try {
 						await rm(sessionFile, { force: true });
-						ctx.ui.notify("✓ New session started, old session permanently deleted", "info");
+						newCtx.ui.notify("✓ New session started, old session permanently deleted", "info");
 					} catch {
-						ctx.ui.notify("New session started, but the old session could not be deleted", "error");
+						newCtx.ui.notify("New session started, but the old session could not be deleted", "error");
 					}
 				},
 			});
